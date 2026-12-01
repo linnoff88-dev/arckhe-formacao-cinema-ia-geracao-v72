@@ -19,7 +19,7 @@ Formaçêo CARCKHÉ com IA (curso 1 de 6), ARCKHÉ Learning v7.2, PT/EN/ES. Púb
 | 7 | aberto | O caminho aberto: ComfyUI com LTX e Wan 2.2, VRAM e licença | decidir se a sua máquina roda vídeo aberto, escolher modelo e licença e registrar o template oficial que vai usar. | máquina (VRAM, disco) → modelo → licença → template oficial → clipe | maquina.txt → `OK: ficha da máquina com 7 campos` |
 | 8 | lista-prompts | Seu gerador de prompts: do storyboard à lista de prompts com um agente | transformar o storyboard do curso 0 numa lista de prompts, um por plano, com um assistente de IA e conferir na página. | storyboard + ficha + look → agente com regras → lista → conferência; mapa + gerador | prompts.txt → `OK: 8 prompts prontos · 30 s` |
 
-Cada aula: diagrama primeiro, passos curtos, blocos com copiar, conferidor (+ bloco opcional de terminal com saída real capturada), prática, teste de 4 perguntas comentadas, resumo, links. Aula 8 fecha com `mapa` + `gerador` e aponta para o curso 2 (`https://linnoff88-dev.github.io/
+Cada aula: diagrama primeiro, passos curtos, blocos com copiar, conferidor (+ bloco opcional de terminal com saída real capturada), prática, teste de 4 perguntas comentadas, resumo, links. Aula 8 fecha com `mapa` + `gerador` e aponta para o curso 2 (`https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-geracao-v72/
 
 Donos de assunto (CURRICULO): este curso é dono de geradores, versões, prompt e ComfyUI/modelos abertos. Plano, ângulo, movimento, luz, ficha (o que é) e decupagem sêo do curso 0 (link, sem reexplicar). Som/voz/trilha/montagem/ética/rótulo sêo do curso 2 (link).
 
