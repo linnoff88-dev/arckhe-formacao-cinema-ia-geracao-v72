@@ -1,6 +1,6 @@
-# REVISÃO independente — formacao-cARCKHÉ-ia-geracao-v72 (19/10/2026)
+# REVISÃO independente — formacao-cinema-ia-geracao-v72 (19/10/2026)
 
-Revisor: subagente que não escreveu o curso, com BRIEF-CURSO, CURRICULO, AUDITORIA-LOCAL e PESQUISA-ESTADO-DA-ARTE (longrun 2026-10-19-formacao-cARCKHÉ-ia-v72). Só leitura; rodou `conferir.py --exemplo/--errado` nas 8 aulas e casos à mão (inclusive um clipe 1280×704); conferiu em fonte primária LTX-2.5 (Hugging Face), docs.ltx.io, docs.comfy.org (Wan 2.2), repositório do FLUX.2, guia de prompt do Google (15/10/2026) e docs.midjourney.com (V8.1, 30/04/2026). Revisão feita sobre o PT, antes da tradução.
+Revisor: subagente que não escreveu o curso, com BRIEF-CURSO, CURRICULO, AUDITORIA-LOCAL e PESQUISA-ESTADO-DA-ARTE (longrun 2026-10-19-formacao-cinema-ia-v72). Só leitura; rodou `conferir.py --exemplo/--errado` nas 8 aulas e casos à mão (inclusive um clipe 1280×704); conferiu em fonte primária LTX-2.5 (Hugging Face), docs.ltx.io, docs.comfy.org (Wan 2.2), repositório do FLUX.2, guia de prompt do Google (15/10/2026) e docs.midjourney.com (V8.1, 30/04/2026). Revisão feita sobre o PT, antes da tradução.
 
 ## Rodada 1 — 7/10
 Bom: toda versão com data; nenhum [incerto] como fato; Sora só como estudo de caso; sem nome de diretor/marca; links para os donos de assunto; quizzes coerentes.
