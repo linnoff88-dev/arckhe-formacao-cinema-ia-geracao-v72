@@ -1,10 +1,10 @@
-[![arckhe-formacao-cinema-ia-geracao-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-geracao-v72/)
+[![arckhe-formacao-cinema-ia-geracao-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-geracao-v72/guia/)
 
 # arckhe-formacao-cinema-ia-geracao-v72 — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-geracao-v72/
+**URL:** https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-geracao-v72/guia/
 
 ## Estrutura
 
@@ -19,7 +19,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-geracao-v72/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-geracao-v72/guia/)
 - [Repositório](https://github.com/linnoff88-dev/arckhe-formacao-cinema-ia-geracao-v72)
 
 ---
